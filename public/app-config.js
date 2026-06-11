@@ -1,3 +1,3 @@
 window.finTrackConfig = {
-  apiBaseUrl: 'https://fintrackbackend-xtg8.onrender.com/api'
+  apiBaseUrl: 'https://fintrack-backend-boat.onrender.com/api'
 };
